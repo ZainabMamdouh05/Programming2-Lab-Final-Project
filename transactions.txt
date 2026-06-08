@@ -1,0 +1,6 @@
+BORROW - Item: B1 - User: bbe08fe6-28fe-42a1-a3fb-57f78c8dc0cb - Time: Tue Oct 21 14:25:00 EEST 2025
+BORROW - Item: M2 - User: bbe08fe6-28fe-42a1-a3fb-57f78c8dc0cb - Time: Tue Oct 21 14:25:56 EEST 2025
+RETURN - Item: M2 - User: bbe08fe6-28fe-42a1-a3fb-57f78c8dc0cb - Time: Tue Oct 21 14:26:05 EEST 2025
+BORROW - Item: ITEM_8355e59e - User: 5f2db5b0-c046-4ebc-b599-81ea204e5ee3 - Time: Tue Oct 21 14:50:40 EEST 2025
+RETURN - Item: ITEM_8355e59e - User: 5f2db5b0-c046-4ebc-b599-81ea204e5ee3 - Time: Tue Oct 21 14:51:15 EEST 2025
+BORROW - Item: ITEM_8355e59e - User: 5f2db5b0-c046-4ebc-b599-81ea204e5ee3 - Time: Tue Oct 21 14:54:37 EEST 2025

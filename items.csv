@@ -1,0 +1,9 @@
+Book,ITEM_8355e59e,Java Programming 2,John Smith,2023,Programming,true,5f2db5b0-c046-4ebc-b599-81ea204e5ee3
+Book,ITEM_1b3370de,Data Structures and Algorithms,Alice Johnson,2022,Computer Science,false,
+Book,ITEM_c34b1841,Database Systems with SQL,Maria Garcia,2021,Databases,false,
+Book,ITEM_96098d62,Artificial Intelligence,Robert Brown,2023,AI,false,
+Book,ITEM_d736fd4c,Information Security,David Wilson,2022,Cybersecurity,false,
+Magazine,ITEM_0e5efb25,Science and Technology Monthly,Science Publications,2024,Science,150,false,
+Magazine,ITEM_fe7133a8,Cultural Review,Cultural Press,2024,Culture,85,false,
+Magazine,ITEM_16ebaf41,Computer World,Tech Media,2024,Technology,42,false,
+Magazine,ITEM_53d897ae,Modern Education,Education Center,2024,Education,23,false,
